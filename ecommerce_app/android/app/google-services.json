@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "166517311597",
+    "project_id": "bmcfinalproject301",
+    "storage_bucket": "bmcfinalproject301.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:166517311597:android:ee30be6c1e07c48758d764",
+        "android_client_info": {
+          "package_name": "com.example.ecommerce_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDL8E-mpPno7LqjJ8Vs4hnS-MoynmbPeVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
